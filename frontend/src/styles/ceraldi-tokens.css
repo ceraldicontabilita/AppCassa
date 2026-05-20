@@ -1,0 +1,114 @@
+/* ============================================
+   CERALDI DESIGN SYSTEM v1
+   Single source of truth per tutte le app Ceraldi
+   (AppDipendenti, AppCassa, AppLotti, Appgestionale)
+   
+   Quando viene aggiornato qui, copiare in tutti i repo.
+   In futuro: estrarre in package npm @ceraldi/design-tokens.
+   ============================================ */
+
+:root {
+  /* === BRAND COLORS === */
+  --ceraldi-violet: #5D29C7;
+  --ceraldi-violet-dark: #4A1FA0;
+  --ceraldi-violet-light: #7B4CE0;
+  --ceraldi-violet-50: #F5F0FF;
+  --ceraldi-violet-100: #EDE9FE;
+  --ceraldi-navy: #1E1B4B;
+  --ceraldi-navy-dark: #15123A;
+
+  /* === SEMANTIC COLORS === */
+  --c-bg: #F7F6FC;
+  --c-surface: #FFFFFF;
+  --c-surface-2: #F9F8FD;
+  --c-text: #15123A;
+  --c-text-muted: #6B6890;
+  --c-text-subtle: #9B97B8;
+  --c-border: #E5E1F2;
+  --c-border-strong: #C9C2E0;
+
+  /* === STATE COLORS === */
+  --c-success: #16A34A;
+  --c-success-bg: #DCFCE7;
+  --c-success-text: #166534;
+  --c-warning: #D97706;
+  --c-warning-bg: #FEF3C7;
+  --c-warning-text: #92400E;
+  --c-danger: #DC2626;
+  --c-danger-bg: #FEE2E2;
+  --c-danger-text: #991B1B;
+  --c-info: #2563EB;
+  --c-info-bg: #DBEAFE;
+  --c-info-text: #1E40AF;
+
+  /* === TYPOGRAPHY === */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Menlo', 'Consolas', monospace;
+
+  --fs-xs: 11px;
+  --fs-sm: 13px;
+  --fs-base: 15px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  /* === SPACING === */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+
+  /* === RADIUS === */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --r-2xl: 22px;
+  --r-full: 9999px;
+
+  /* === SHADOWS === */
+  --sh-sm: 0 1px 3px rgba(30, 27, 75, 0.05);
+  --sh-md: 0 2px 8px rgba(30, 27, 75, 0.06);
+  --sh-lg: 0 8px 24px rgba(30, 27, 75, 0.12);
+  --sh-xl: 0 16px 40px rgba(30, 27, 75, 0.16);
+
+  /* === GRADIENT BRAND === */
+  --grad-brand: linear-gradient(135deg, var(--ceraldi-violet) 0%, var(--ceraldi-navy) 100%);
+  --grad-brand-soft: linear-gradient(135deg, #F5F0FF 0%, #EDE9FE 100%);
+
+  /* === TRANSITIONS === */
+  --t-fast: 0.1s ease;
+  --t-base: 0.15s ease;
+  --t-slow: 0.3s ease;
+}
+
+/* Backward-compat aliases con i nomi vecchi (così non rompo i CSS già scritti) */
+:root {
+  --violet: var(--ceraldi-violet);
+  --violet-dark: var(--ceraldi-violet-dark);
+  --violet-light: var(--ceraldi-violet-light);
+  --navy: var(--ceraldi-navy);
+  --navy-dark: var(--ceraldi-navy-dark);
+  --bg: var(--c-bg);
+  --surface: var(--c-surface);
+  --text: var(--c-text);
+  --text-muted: var(--c-text-muted);
+  --border: var(--c-border);
+  --success: var(--c-success);
+  --warning: var(--c-warning);
+  --danger: var(--c-danger);
+  --radius: var(--r-lg);
+  --shadow: var(--sh-md);
+  --shadow-lg: var(--sh-lg);
+}
